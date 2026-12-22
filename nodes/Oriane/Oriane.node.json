@@ -1,0 +1,18 @@
+{
+	"node": "@oriane-xyz/n8n-nodes-oriane.oriane",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Analytics"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/oriane-xyz/n8n-nodes#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/oriane-xyz/n8n-nodes#readme"
+			}
+		]
+	}
+}

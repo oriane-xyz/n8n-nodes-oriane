@@ -1,9 +1,9 @@
 {
 	"name": "@oriane-xyz/n8n-nodes-oriane",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Search and fetch Instagram, TikTok and YouTube posts and creator profiles in n8n with Oriane",
 	"license": "MIT",
-	"homepage": "https://github.com/oriane-xyz/n8n-nodes#readme",
+	"homepage": "https://github.com/oriane-xyz/n8n-nodes-oriane#readme",
 	"keywords": [
 		"n8n-community-node-package",
 		"n8n",
@@ -18,15 +18,15 @@
 	],
 	"author": {
 		"name": "Oriane",
-		"email": "security@oriane.xyz",
+		"email": "thibaut+oriane-distributor@oriane.xyz",
 		"url": "https://www.oriane.xyz"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/oriane-xyz/n8n-nodes.git"
+		"url": "git+https://github.com/oriane-xyz/n8n-nodes-oriane.git"
 	},
 	"bugs": {
-		"url": "https://github.com/oriane-xyz/n8n-nodes/issues"
+		"url": "https://github.com/oriane-xyz/n8n-nodes-oriane/issues"
 	},
 	"publishConfig": {
 		"access": "public"

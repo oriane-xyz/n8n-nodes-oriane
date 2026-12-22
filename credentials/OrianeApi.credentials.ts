@@ -11,7 +11,7 @@ export class OrianeApi implements ICredentialType {
 
 	displayName = 'Oriane API';
 
-	documentationUrl = 'https://github.com/oriane-xyz/n8n-nodes#credentials';
+	documentationUrl = 'https://github.com/oriane-xyz/n8n-nodes-oriane#credentials';
 
 	icon: Icon = { light: 'file:../icons/oriane.svg', dark: 'file:../icons/oriane.dark.svg' };
 

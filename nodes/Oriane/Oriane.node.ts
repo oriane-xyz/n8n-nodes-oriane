@@ -1,6 +1,7 @@
 import { type INodeType, type INodeTypeDescription, NodeConnectionTypes } from 'n8n-workflow';
 
 import { accountOperations } from './resources/account';
+import { withAgentDefaults } from './resources/agent';
 import { assetFields, assetOperations } from './resources/asset';
 import { contentFields, contentOperations } from './resources/content';
 import { profileFields, profileOperations } from './resources/profile';
@@ -50,13 +51,13 @@ export class Oriane implements INodeType {
 				default: 'content',
 			},
 			...contentOperations,
-			...contentFields,
+			...withAgentDefaults(contentFields),
 			...profileOperations,
-			...profileFields,
+			...withAgentDefaults(profileFields),
 			...taskOperations,
 			...taskFields,
 			...assetOperations,
-			...assetFields,
+			...withAgentDefaults(assetFields),
 			...accountOperations,
 		],
 	};

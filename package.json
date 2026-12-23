@@ -1,6 +1,6 @@
 {
 	"name": "@oriane-xyz/n8n-nodes-oriane",
-	"version": "1.0.1",
+	"version": "1.1.0",
 	"description": "Search and fetch Instagram, TikTok and YouTube posts and creator profiles in n8n with Oriane",
 	"license": "MIT",
 	"homepage": "https://github.com/oriane-xyz/n8n-nodes-oriane#readme",

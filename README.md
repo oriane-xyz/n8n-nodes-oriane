@@ -54,7 +54,7 @@ The node defaults to the Basic projection and 10 results. Raise them only as far
 
 **Track accounts.** Oriane **Content > Acquire in Background** with the handles of the accounts, then **Task > Get** until the status is `successful`, then **Task > Get Results** with **Return All**.
 
-**AI Agent.** Add the Oriane node as a tool of an AI Agent so that it can search posts and creators to answer questions.
+**AI Agent.** Add the Oriane node as a tool of an AI Agent and ask your question. The agent writes the filters, the sorting and the number of results itself, with no other setup. To let it search by picture, add the node a second time with **Resource** set to **Asset**. Set a field yourself to take it back from the agent, for example **Max Results** to cap the credits of each search.
 
 ## Coverage
 

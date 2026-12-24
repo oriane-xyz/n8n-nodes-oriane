@@ -13,7 +13,7 @@ const agentDefaults: Record<string, INodeProperties['default']> = {
 		'json',
 		queryTree(
 			'{ "operator": "and", "filters": { "platform": { "includes": ["tiktok"] }, "transcript": { "includesExactly": { "values": ["iced matcha"] } }, "publishedAt": { "after": "2026-01-31T00:00:00Z" }, "viewsCount": { "min": 100000 } } }',
-			'caption, transcript (spoken words), onScreenText, title, hashtags, mentionHandles, profileHandle. List filters take includes or excludes: platform (instagram, tiktok, youtube), format (video, image, carousel), captionLanguage (en), locationCountryCode (US). Range filters take min or max: viewsCount, interactionsCount, profileFollowersCount. To find videos that look like a picture or a description, create an asset first: "visualSimilarity": { "includes": { "values": [{ "assetId": "ast_..." }] } }',
+			'caption, transcript (spoken words), onScreenText, title, hashtags, mentionHandles, profileHandle. List filters take includes or excludes: platform (instagram, tiktok, youtube), format (video, image, carousel), captionLanguage (en), locationCountryCode (US). Range filters take min or max: viewsCount, interactionsCount, profileFollowersCount. To find videos that look like a picture or a description, create an asset first, then send { "operator": "and", "filters": { "visualSimilarity": { "includes": { "values": [{ "assetId": "ast_..." }] } } } }',
 		),
 	),
 	'content.search.maxResults': fromAgent(

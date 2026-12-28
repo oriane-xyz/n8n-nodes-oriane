@@ -6,12 +6,12 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://github.com/oriane-xyz/n8n-nodes-oriane#credentials"
+				"url": "https://www.oriane.xyz/integrations/n8n"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://github.com/oriane-xyz/n8n-nodes-oriane#readme"
+				"url": "https://www.oriane.xyz/integrations/n8n"
 			}
 		]
 	}
